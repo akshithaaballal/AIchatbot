@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Join Our Team | Career Portal</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet" />
+</head>
+
+<body>
+  <!-- Header Section -->
+  <header class="hero">
+    <div class="hero-content">
+      <h1>🚀 Join Our Growing Team</h1>
+      <p>Be part of something amazing. Let’s build the future together.</p>
+      <a href="#apply" class="btn-primary">Apply Now</a>
+    </div>
+  </header>
+
+  <!-- About Section -->
+  <section class="about">
+    <h2>Why Work With Us?</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>🌱 Growth</h3>
+        <p>We help you grow with mentorship, challenges, and real opportunities.</p>
+      </div>
+      <div class="card">
+        <h3>🤝 Culture</h3>
+        <p>Join a team that values collaboration, creativity, and inclusivity.</p>
+      </div>
+      <div class="card">
+        <h3>💡 Innovation</h3>
+        <p>Work on exciting projects using the latest technologies and ideas.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Apply Section -->
+  <section id="apply" class="apply">
+    <h2>Ready to Apply?</h2>
+    <p>Our chatbot will guide you through the quick application process.</p>
+    <button class="btn-secondary" onclick="openChat()">Start Chat</button>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 CareerBot | Designed with ❤️ using Landbot</p>
+  </footer>
+
+  <!-- 🟢 Landbot Chatbot Embed -->
+ <script SameSite="None; Secure" type="module" src="https://cdn.landbot.io/landbot-3/landbot-3.0.0.mjs"></script>
+<div id="myLandbot" style="width: 100%; height: 500px"></div>
+<script type="module">
+  var myLandbot = new Landbot.Container({
+    container: '#myLandbot',
+    configUrl: 'https://storage.googleapis.com/landbot.online/v3/H-3219511-25FXR8AWWDO0TMZF/index.json',
+  });
+</script>
+</body>
+</html>
